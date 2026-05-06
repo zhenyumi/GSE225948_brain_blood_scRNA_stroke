@@ -1,0 +1,25 @@
+reference_id	reference_type	path_or_url	priority	project_use	status	project_stage	notes
+source_paper	local_pdf	references/Source_paper.pdf	highest	experimental design, methods, annotations, comparisons, limitations	present	analysis-planning only	Primary scientific authority for GSE225948
+geo_accession	database_record	GSE225948	high	GEO series metadata and supplementary file provenance	to_check	analysis-planning only	Official GEO accession for this project
+bioproject	database_record	PRJNA938082	high	BioProject and SRA linkage	to_check	analysis-planning only	Recorded in local metadata
+codex_best_practices	official_doc	https://developers.openai.com/codex/learn/best-practices	medium	project governance and reproducible agent work	to_check	analysis-planning only	For Codex workflow discipline
+codex_agents_md	official_doc	https://developers.openai.com/codex/guides/agents-md	medium	AGENTS.md governance	to_check	analysis-planning only	For project agent instructions
+seurat_main	official_doc	https://satijalab.org/seurat/	high	R-first single-cell workflow reference	to_check	analysis-planning only	Use after Phase 03 validation
+seurat_v5_get_started	official_doc	https://satijalab.org/seurat/articles/get_started_v5_new	high	Seurat v5 object construction	to_check	analysis-planning only	Use after matrix validation
+seurat_v5_commands	official_doc	https://satijalab.org/seurat/articles/seurat5_essential_commands.html	high	Seurat v5 object/layer operations	to_check	analysis-planning only	Use after matrix validation
+seurat_findmarkers	official_doc	https://satijalab.org/seurat/reference/findmarkers	medium	marker or DE method reference	to_check	analysis-planning only	Not approved until design and matrix gates pass
+osca	official_book	https://bioconductor.org/books/devel/OSCA/	high	single-cell workflow foundations	to_check	analysis-planning only	Reference for QC, annotation, analysis planning
+osca_multisample	official_book	https://www.bioconductor.org/books/3.15/OSCA.multisample/	high	multisample and replicate-aware analysis	to_check	analysis-planning only	Required before sample-level inference
+single_cell_best_practices	official_guide	https://www.sc-best-practices.org/preamble.html	high	single-cell best-practice guidance	to_check	analysis-planning only	Use as authoritative guide
+singlecellexperiment	official_doc	https://bioconductor.org/packages/SingleCellExperiment	medium	Bioconductor object reference	to_check	analysis-planning only	R object ecosystem
+scater	official_doc	https://bioconductor.org/packages/scater	medium	QC and visualization reference	to_check	analysis-planning only	Use after QC planning
+scran	official_doc	https://bioconductor.org/packages/scran	medium	normalization and single-cell methods	to_check	analysis-planning only	Use after matrix validation
+scdblfinder	official_doc	https://bioconductor.org/packages/release/bioc/html/scDblFinder.html	medium	doublet detection reference	to_check	analysis-planning only	Only if justified by QC plan
+muscat	official_vignette	https://bioconductor.org/packages/release/bioc/vignettes/muscat/inst/doc/analysis.html	medium	multisample/pseudobulk planning	to_check	analysis-planning only	Requires raw-count and replicate validation
+edger	official_doc	https://bioconductor.org/packages/edgeR	medium	raw-count-dependent DE reference	to_check	analysis-planning only	Not approved unless raw counts and design support exist
+deseq2	official_doc	https://bioconductor.org/packages/DESeq2	medium	raw-count-dependent DE reference	to_check	analysis-planning only	Not approved unless raw counts and design support exist
+clusterprofiler_book	official_book	https://yulab-smu.top/biomedical-knowledge-mining-book/	medium	pathway and gene set analysis	to_check	analysis-planning only	Requires valid gene-level statistics
+fgsea	official_doc	https://bioconductor.org/packages/fgsea	medium	gene set enrichment reference	to_check	analysis-planning only	Requires valid ranked statistics
+scanpy_tutorials	official_doc	https://scanpy.readthedocs.io/en/stable/tutorials/index.html	low	Python conceptual reference only	to_check	analysis-planning only	Formal analysis is R-first
+slingshot	official_doc	https://bioconductor.org/packages/release/bioc/html/slingshot.html	low	optional trajectory readiness reference	to_check	analysis-planning only	Not approved by default
+liana_py	official_doc	https://liana-py.readthedocs.io/	low	optional cell-cell communication reference	to_check	analysis-planning only	Not approved by default

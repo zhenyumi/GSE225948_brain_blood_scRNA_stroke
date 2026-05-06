@@ -1,0 +1,12 @@
+# Phase 05a Memory Profile
+
+**Date**: 2026-05-01 16:47:21.97931
+**Seurat version**: 5.5.0
+
+Counts CSV file size (compressed): 4.17 MB
+Metadata CSV file size (compressed): 0.04 MB
+Sparse matrix non-zero entries: 539232
+Sparse matrix size in memory: 8.36 MB
+Seurat object size in memory: 8.92 MB
+Object dimensions: 27514 genes x 1143 cells
+RDS file size (compressed): 4.85 MB

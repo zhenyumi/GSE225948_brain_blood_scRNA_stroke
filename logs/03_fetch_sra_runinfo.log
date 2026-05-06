@@ -1,0 +1,53 @@
+==========================================
+SRA RunInfo fetch: 2026-05-01 14:05:32
+BioProject: PRJNA938082
+==========================================
+[INFO] Using uv as Python runner
+[INFO] Fetching SRA data for PRJNA938082
+[XML] Fetching: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=sra&id=26766251,26766252,26766253,26766254,26766255,26766256,26766257,26766258,26766259,26766260,26766261,26766262,26766263,26766264,26766265,26766266,26766267,26766268,26766269,26766270,26766271,26766272,26766273,26766274,26766275,26766276,26766277,26766278,26766279&retmode=xml
+[XML] Received 324399 bytes
+[XML] Found 29 experiment packages
+[XML] Parsed 29 run records
+[OK] CSV: <PROJECT_ROOT>/data/metadata/SraRunTable.csv (29 rows)
+[OK] Run accessions: <PROJECT_ROOT>/data/raw_sra/run_accessions.txt (29 accessions)
+
+[DONE] SRA RunInfo summary:
+  Total runs: 29
+  CSV: <PROJECT_ROOT>/data/metadata/SraRunTable.csv
+  Accessions: <PROJECT_ROOT>/data/raw_sra/run_accessions.txt
+
+=== SRA Run Info Summary ===
+SraRunTable: <PROJECT_ROOT>/data/metadata/SraRunTable.csv
+Run accessions: <PROJECT_ROOT>/data/raw_sra/run_accessions.txt (      29 runs)
+Run list:
+SRR23601460
+SRR23601459
+SRR23601458
+SRR23601457
+SRR23601456
+SRR23601455
+SRR23601454
+SRR23601453
+SRR23601452
+SRR23601451
+SRR23601450
+SRR23601449
+SRR23601448
+SRR23601447
+SRR23601446
+SRR23601445
+SRR23601444
+SRR23601443
+SRR23601442
+SRR23601441
+SRR23601440
+SRR23601439
+SRR23601438
+SRR23601437
+SRR23601436
+SRR23601435
+SRR23601434
+SRR23601433
+SRR23601432
+
+[DONE] SRA RunInfo fetch complete: 2026-05-01 14:05:35

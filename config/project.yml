@@ -1,0 +1,70 @@
+project_name: GSE225948_brain_blood_scRNA_stroke
+geo_accession: GSE225948
+bioproject: PRJNA938082
+source_paper: references/Source_paper.pdf
+
+analysis_mode: planning_only
+matrix_format_status: preliminary_processed_noninteger_units_uncertain
+seurat_object_strategy_status: full_validated
+phase05b_status: PASS
+phase06a_status: PASS
+phase07_status: PASS
+phase08_status: PASS_WITH_WARNINGS
+phase09_status: PASS
+phase10_status: PASS
+phase11_status: PASS
+phase11b_status: PASS
+phase11c_status: PASS
+phase11d_status: PASS
+phase11d_type: "supplemental_visualization_not_main_pipeline"
+phase11d_prompt: "docs/phase11d_cd47_visualization_prompt.txt"
+phase11d_required_phase11b_max_cells_per_ident: 2000
+phase11d_enhanced_status: PASS
+phase11d_enhanced_date: "2026-05-04"
+phase11d_enhanced_script: "scripts/phase11d_cd47_visualization/phase11d_plot_cd47_mg_enhanced.R"
+phase11d_enhanced_note: "Enhanced reads TSVs only; no Seurat object loaded; no DE rerun; original Phase 11d retained"
+phase11e_status: PASS
+phase11e_date: "2026-05-05"
+phase11e_type: "supplemental_visualization_not_main_pipeline"
+phase11e_gene: "Sirpa"
+phase11e_display_label: "SIRPalpha (Sirpa)"
+phase11e_script: "scripts/phase11e_sirpa_mg_visualization/phase11e_plot_sirpa_mg.R"
+phase11e_note: "Supplemental Sirpa visualization; same 6000-cell Mg plotting subset as Phase 11d Cd47; JoinLayers on subset only; no DE rerun; no data/objects modified"
+phase11_direction_convention: control_denominator
+phase11b_remediation_status: PASS
+phase11b_remediation_reason: "add max.cells.per.ident=2000 random.seed=1 to match source paper"
+phase11b_remediation_archive: "results/archive/phase11b_pre_maxcells2000_remediation_20260503_160037/"
+require_data_driven_decisions: true
+
+primary_language: R
+optional_language_reference: Python
+
+data_paths:
+  raw_geo: data/raw_geo
+  processed_geo: data/processed_geo
+  metadata: data/metadata
+  raw_sra_accessions: data/raw_sra/run_accessions.txt
+  checksums: checksums/sha256sum.txt
+
+metadata_files:
+  sample_metadata_tsv: data/metadata/sample_metadata.tsv
+  sample_metadata_csv: data/metadata/sample_metadata.csv
+  sra_run_table: data/metadata/SraRunTable.csv
+  processed_files_manifest: data/metadata/processed_files_manifest.tsv
+  download_manifest: data/metadata/download_manifest.tsv
+
+focus_cell_types:
+  status: focus_hints_pending_validation
+  description: biological priorities, not assumed detected cell types
+  hints:
+    - microglia
+    - astrocytes
+    - neurons
+
+policies:
+  source_paper_priority: highest
+  official_documentation_required: true
+  no_fastq_download_in_planning: true
+  no_seurat_or_scanpy_in_planning: true
+  no_data_file_modification_in_planning: true
+  no_focus_analysis_before_phase08: true

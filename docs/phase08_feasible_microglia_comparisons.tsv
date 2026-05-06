@@ -1,0 +1,10 @@
+comparison_id	comparison_label	phase04_status	mg_in_all_groups	mg_min_cells_per_sample	mg_total_cells_comparison	feasibility_note
+1	Young brain Sham D02 vs Stroke D02	approved	yes	58	13890	feasible_for_later_planning; raw-count-dependent methods blocked by matrix status; MAST/FindMarkers remain later method candidates requiring Phase 11 method review
+3	Young brain Stroke D02 vs Stroke D14	approved	yes	58	7863	feasible_for_later_planning; raw-count-dependent methods blocked by matrix status; MAST/FindMarkers remain later method candidates requiring Phase 11 method review
+2	Young brain Sham D02 vs Stroke D14	approved_with_caution	yes	58	16044	feasible_for_later_planning; caution from Phase 04 (no time-matched Sham D14 baseline); raw-count-dependent methods blocked by matrix status; MAST/FindMarkers remain later method candidates requiring Phase 11 method review
+7	Aged brain Sham D02 vs Stroke D02 (male)	descriptive_only	yes	326	655	limitation_only; n=1 per group; replicate support inadequate for formal inference
+8	Aged brain Sham D02 vs Stroke D02 (female)	descriptive_only	yes	170	3511	limitation_only; n=1 vs n=2; replicate support inadequate for formal inference
+9	Aged brain Sham D02 vs Stroke D02 (pooled sex)	descriptive_only	yes	170	4166	limitation_only; sex-confounded; replicate support inadequate for formal inference
+10	Aged brain Sham D02 (F) vs Stroke D14 (F)	descriptive_only	yes	1804	4189	limitation_only; n=1 per group; no time-matched Sham D14
+11	Aged brain D02 vs D14 (pooled)	descriptive_only	yes	170	4627	limitation_only; unbalanced 3 vs 1; sex-confounded
+12	Aged vs Young brain (any condition)	paper_reported_but_blocked_by_current_matrix	yes	58	24707	unresolved; Mg present but matrix blocks raw-count-dependent methods; could become feasible if raw counts obtained or method-supported alternative formally approved

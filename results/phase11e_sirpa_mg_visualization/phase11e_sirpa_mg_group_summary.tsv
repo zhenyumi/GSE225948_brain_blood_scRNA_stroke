@@ -1,0 +1,4 @@
+group_label	display_group	n_gsm	total_cells_in_plotting_subset	mean_pct_sirpa_positive	median_pct_sirpa_positive	min_pct_sirpa_positive	max_pct_sirpa_positive	mean_sirpa_expression_group_mean	median_sirpa_expression_group_median	min_mean_sirpa_expression	max_mean_sirpa_expression	low_cell_count_gsm_flag
+ShamD02	Sham D02	4	2000	24.9347	20.5697	18.5124	40.0871	0.3047	0.2284	0.1959	0.5661	FALSE
+StrokeD02	Stroke D02	4	2000	42.6188	39.6664	30.6163	60.5263	0.447	0.5105	0.0397	0.7272	TRUE
+StrokeD14	Stroke D14	4	2000	41.5578	42.3203	18.2927	63.2979	0.8244	0.7934	0.2023	1.5086	FALSE

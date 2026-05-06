@@ -1,0 +1,101 @@
+metadata_label	label_type	paper_term	mapping_category	evidence	notes
+BAM	parent	Border-associated macrophages (BAM)	exact paper match	Phase 02: paper Table; 13 brain clusters	
+Bc	parent	B cells (Bc)	exact paper match	Phase 02: paper Table; 13 brain clusters AND 9 blood clusters	Present in both brain and blood; paper defines separate clusters per tissue.
+DC	parent	Dendritic cells (DC)	exact paper match	Phase 02: paper Table; 13 brain clusters AND 9 blood clusters	Present in both brain and blood; paper defines separate clusters per tissue.
+EC	parent	Endothelial cells (EC)	exact paper match	Phase 02: paper Table; 13 brain clusters	
+Eos.Bas	parent	Eosinophils-basophils (EosBas)	paper-supported abbreviation	Phase 02: paper uses 'EosBas'; metadata uses dot-notation 'Eos.Bas'	Metadata uses dot-notation (Eos.Bas); paper uses EosBas. Functional equivalence assumed.
+Epi	parent	Epithelial-like cells (Epi)	exact paper match	Phase 02: paper Table; 13 brain clusters	
+Gran	parent	Granulocytes (Gran)	exact paper match	Phase 02: paper Table; 13 brain clusters	
+MaC	parent	Mast cells (MaC)	exact paper match	Phase 02: paper Table; 13 brain clusters	
+MC	parent	Vascular mural cells (MC)	exact paper match	Phase 02: paper Table; 13 brain clusters	
+MdC	parent	Myeloid-derived cells (MdC)	exact paper match	Phase 02: paper Table; 13 brain clusters	
+Mg	parent	Microglia (Mg)	exact paper match	Phase 02: paper Table; 13 brain clusters	
+Mo	parent	Monocytes (Mo)	exact paper match	Phase 02: paper Table; 9 blood clusters	
+Neu	parent	Neutrophils (Neu)	exact paper match	Phase 02: paper Table; 9 blood clusters	
+NK	parent	NK cells (NK)	exact paper match	Phase 02: paper Table; 13 brain clusters AND 9 blood clusters	Present in both brain and blood; paper defines separate clusters per tissue.
+OD	parent	Oligodendrocytes (OD)	exact paper match	Phase 02: paper Table; 13 brain clusters	
+pre	parent	Various precursors (pre)	exact paper match	Phase 02: paper Table; 9 blood clusters	
+Tc	parent	T cells (Tc)	exact paper match	Phase 02: paper Table; 13 brain clusters AND 9 blood clusters	Present in both brain and blood; paper defines separate clusters per tissue.
+UC	parent	Unclassified (UC)	exact paper match	Phase 02: paper Table; 9 blood clusters	
+BAM1	sub.celltype	BAM1	exact paper match	Phase 02: paper subcluster table	
+BAM2	sub.celltype	BAM2	exact paper match	Phase 02: paper subcluster table	
+BAM3	sub.celltype	BAM3	exact paper match	Phase 02: paper subcluster table	
+BAM4	sub.celltype	BAM4	exact paper match	Phase 02: paper subcluster table	
+BAM5	sub.celltype	BAM5	exact paper match	Phase 02: paper subcluster table	
+Bas	sub.celltype	Bas (subcluster of EosBas)	exact paper match	Phase 02: EosBas cluster in paper; Bas/Eos subclusters	Subcluster of Eos.Bas parent; paper groups eosinophils and basophils together
+Bc1	sub.celltype	Bc1 (subcluster of Bc)	exact paper match	Phase 02: consistent with paper subcluster numbering pattern	
+Bc2	sub.celltype	Bc2 (subcluster of Bc)	exact paper match	Phase 02: consistent with paper subcluster numbering pattern	
+Bc3	sub.celltype	Bc3 (subcluster of Bc)	exact paper match	Phase 02: consistent with paper subcluster numbering pattern	
+Bc4	sub.celltype	Bc4 (subcluster of Bc)	exact paper match	Phase 02: consistent with paper subcluster numbering pattern	
+Bc5	sub.celltype	Bc5 (subcluster of Bc)	exact paper match	Phase 02: consistent with paper subcluster numbering pattern	
+Bc6	sub.celltype	Bc6 (subcluster of Bc)	exact paper match	Phase 02: consistent with paper subcluster numbering pattern	
+Bc7	sub.celltype	Bc7 (subcluster of Bc)	exact paper match	Phase 02: consistent with paper subcluster numbering pattern	
+DC1	sub.celltype	DC1	exact paper match	Phase 02: paper subcluster table	Present in both brain and blood per T2 data
+DC2	sub.celltype	DC2	exact paper match	Phase 02: paper subcluster table	Present in both brain and blood per T2 data
+DC3	sub.celltype	DC3	exact paper match	Phase 02: paper subcluster table	Present in both brain and blood per T2 data
+DC4	sub.celltype	DC4	exact paper match	Phase 02: paper subcluster table	Present in both brain and blood per T2 data
+DC5	sub.celltype	DC5	exact paper match	Phase 02: paper subcluster table	Present in both brain and blood per T2 data
+DC6	sub.celltype	DC6	exact paper match	Phase 02: paper subcluster table	
+DC7	sub.celltype	DC7	exact paper match	Phase 02: paper subcluster table	
+DC8	sub.celltype	DC8	exact paper match	Phase 02: paper subcluster table	
+DC9	sub.celltype	DC9	exact paper match	Phase 02: paper subcluster table	
+EC1	sub.celltype	EC1	exact paper match	Phase 02: paper subcluster table	
+EC2	sub.celltype	EC2	exact paper match	Phase 02: paper subcluster table	
+EC3	sub.celltype	EC3	exact paper match	Phase 02: paper subcluster table	
+EC4	sub.celltype	EC4	exact paper match	Phase 02: paper subcluster table	
+EC5	sub.celltype	EC5	exact paper match	Phase 02: paper subcluster table	
+EC6	sub.celltype	EC6	exact paper match	Phase 02: paper subcluster table	
+EC7	sub.celltype	EC7	exact paper match	Phase 02: paper subcluster table	
+EC8	sub.celltype	EC8	exact paper match	Phase 02: paper subcluster table	
+EC9	sub.celltype	EC9	exact paper match	Phase 02: paper subcluster table	
+Eos	sub.celltype	Eos (subcluster of EosBas)	exact paper match	Phase 02: EosBas cluster in paper; Bas/Eos subclusters	Subcluster of Eos.Bas parent; paper groups eosinophils and basophils together
+Epi	sub.celltype	Epithelial-like cells (Epi)	exact paper match	Phase 02: paper major cluster name	
+Gran1	sub.celltype	Gran1	exact paper match	Phase 02: paper subcluster table	
+Gran2	sub.celltype	Gran2	exact paper match	Phase 02: paper subcluster table	
+Gran3	sub.celltype	Gran3	exact paper match	Phase 02: paper subcluster table	
+Gran4	sub.celltype	Gran4	exact paper match	Phase 02: paper subcluster table	
+Gran5	sub.celltype	Gran5	exact paper match	Phase 02: paper subcluster table	
+Gran6	sub.celltype	Gran6	exact paper match	Phase 02: paper subcluster table	
+MaC	sub.celltype	Mast cells (MaC)	exact paper match	Phase 02: paper major cluster name	
+MC1	sub.celltype	MC1 (subcluster of MC)	exact paper match	Phase 02: consistent with paper subcluster numbering pattern	
+MC2	sub.celltype	MC2 (subcluster of MC)	exact paper match	Phase 02: consistent with paper subcluster numbering pattern	
+MdC1	sub.celltype	MdC1	exact paper match	Phase 02: paper subcluster table	
+MdC2	sub.celltype	MdC2	exact paper match	Phase 02: paper subcluster table	
+MdC3	sub.celltype	MdC3	exact paper match	Phase 02: paper subcluster table	
+MdC4	sub.celltype	MdC4	exact paper match	Phase 02: paper subcluster table	
+MdC5	sub.celltype	MdC5	exact paper match	Phase 02: paper subcluster table	
+MdC6	sub.celltype	MdC6	exact paper match	Phase 02: paper subcluster table	
+Mg1	sub.celltype	Mg1	exact paper match	Phase 02: paper subcluster table	
+Mg2	sub.celltype	Mg2	exact paper match	Phase 02: paper subcluster table	
+Mg3	sub.celltype	Mg3	exact paper match	Phase 02: paper subcluster table	
+Mg4	sub.celltype	Mg4	exact paper match	Phase 02: paper subcluster table	
+Mg5	sub.celltype	Mg5	exact paper match	Phase 02: paper subcluster table	
+Mg6	sub.celltype	Mg6	exact paper match	Phase 02: paper subcluster table	
+Mg7	sub.celltype	Mg7	exact paper match	Phase 02: paper subcluster table	
+Mg8	sub.celltype	Mg8	exact paper match	Phase 02: paper subcluster table	
+Mo1	sub.celltype	Mo1	exact paper match	Phase 02: paper subcluster table	
+Mo2	sub.celltype	Mo2	exact paper match	Phase 02: paper subcluster table	
+Mo3	sub.celltype	Mo3	exact paper match	Phase 02: paper subcluster table	
+Mo4	sub.celltype	Mo4	exact paper match	Phase 02: paper subcluster table	
+Mo5	sub.celltype	Mo5	exact paper match	Phase 02: paper subcluster table	
+Neu1	sub.celltype	Neu1	exact paper match	Phase 02: paper subcluster table	
+Neu2	sub.celltype	Neu2	exact paper match	Phase 02: paper subcluster table	
+Neu3	sub.celltype	Neu3	exact paper match	Phase 02: paper subcluster table	
+Neu4	sub.celltype	Neu4	exact paper match	Phase 02: paper subcluster table	
+Neu5	sub.celltype	Neu5	exact paper match	Phase 02: paper subcluster table	
+Neu6	sub.celltype	Neu6	exact paper match	Phase 02: paper subcluster table	
+NK1	sub.celltype	NK1 (subcluster of NK)	exact paper match	Phase 02: consistent with paper subcluster numbering pattern	Present in both brain (469 cells) and blood (1206 cells)
+NK2	sub.celltype	NK2 (subcluster of NK)	exact paper match	Phase 02: consistent with paper subcluster numbering pattern	Present in both brain (59 cells) and blood (206 cells)
+NK3	sub.celltype	NK3 (subcluster of NK)	exact paper match	Phase 02: consistent with paper subcluster numbering pattern	
+OD	sub.celltype	Oligodendrocytes (OD)	exact paper match	Phase 02: paper major cluster name	
+pre1	sub.celltype	pre1 (subcluster of pre)	exact paper match	Phase 02: consistent with paper subcluster numbering pattern	
+pre2	sub.celltype	pre2 (subcluster of pre)	exact paper match	Phase 02: consistent with paper subcluster numbering pattern	
+pre3	sub.celltype	pre3 (subcluster of pre)	exact paper match	Phase 02: consistent with paper subcluster numbering pattern	
+Tc1	sub.celltype	Tc1	exact paper match	Phase 02: paper subcluster table	Present in both brain (673 cells) and blood (2584 cells)
+Tc2	sub.celltype	Tc2	exact paper match	Phase 02: paper subcluster table	Present in both brain (656 cells) and blood (2547 cells)
+Tc3	sub.celltype	Tc3	exact paper match	Phase 02: paper subcluster table	Present in both brain (211 cells) and blood (1208 cells)
+Tc4	sub.celltype	Tc4	exact paper match	Phase 02: paper subcluster table	Present in both brain (142 cells) and blood (310 cells)
+Tc5	sub.celltype	Tc5	exact paper match	Phase 02: paper subcluster table	Present in both brain (105 cells) and blood (272 cells)
+Tc6	sub.celltype	Tc6	exact paper match	Phase 02: paper subcluster table	Brain-only (226 cells)
+Tc7	sub.celltype	Tc7	exact paper match	Phase 02: paper subcluster table	Brain-only (113 cells)
+UC	sub.celltype	Unclassified (UC)	exact paper match	Phase 02: paper major cluster name	

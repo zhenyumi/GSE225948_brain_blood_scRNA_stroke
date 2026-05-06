@@ -1,0 +1,19 @@
+checklist_id	category	requirement	verification_method	status	upstream_gate
+C11-001	object	brain_merged_seurat.rds exists and loads without error	file.exists() + readRDS() in R; verify class is Seurat	pending_phase11b	Phase 05b object construction
+C11-002	object	blood_merged_seurat.rds exists and loads without error	file.exists() + readRDS() in R; verify class is Seurat	pending_phase11b	Phase 05b object construction
+C11-003	method	MAST package available in R environment	requireNamespace("MAST") returns TRUE; packageVersion("MAST")	pending_phase11b	N/A (software dependency)
+C11-004	adequacy	Adequacy table computed and reviewed	this report (phase11_comparison_adequacy.tsv); 66 comparisons assessed	verified	Phase 11 adequacy computation
+C11-005	adequacy	51 clean-adequacy (approved_for_phase11b) items identified	this report; count of approved_for_phase11b rows = 51	verified	Phase 11 adequacy computation
+C11-006	adequacy	10 warning-tier (approved_with_warnings) items identified	this report; count of approved_with_warnings rows = 10	verified	Phase 11 adequacy computation
+C11-007	layer	JoinLayers dry-run passes on smallest passing label	Load brain_merged; subset to smallest approved label (NK in brain_ShamD02_vs_StrokeD02: 62 cells); run JoinLayers(); verify no error	pending_phase11b	Phase 05b object construction
+C11-008	layer	FindMarkers dry-run produces valid output	Run FindMarkers on NK subset (brain_ShamD02_vs_StrokeD02) with MAST; verify data.frame output with p_val and avg_log2FC columns	pending_phase11b	C11-007 (JoinLayers pass)
+C11-009	layer	RNA@data layer accessible after JoinLayers	After JoinLayers on subset, verify GetAssayData(obj, layer="data") returns non-NULL matrix	pending_phase11b	C11-007 (JoinLayers pass)
+C11-010	layer	RNA@counts layer all-zero confirmed	Verify all values in RNA@counts are 0 for both brain and blood objects; confirms only log-normalized data available	pending_phase11b	Phase 05b object construction
+C11-011	dry_run	Output directories created	dir.create("results/phase11b/de_tables/", recursive=TRUE); dir.create("results/phase11b/volcano_plots/", recursive=TRUE)	pending_phase11b	N/A (filesystem setup)
+C11-012	governance	plan.md updated with Phase 11 PASS status	Verify plan.md contains Phase 11 section with PASS verdict	verified	Phase 11 completion
+C11-013	governance	config/project.yml updated with phase11_status	Verify config/project.yml contains phase11_status: PASS	verified	Phase 11 completion
+C11-014	governance	No expression matrices read during Phase 11b	Review Phase 11b logs; confirm no calls to read.csv/read.table on counts files; confirm only Seurat object loading	pending_phase11b	AGENTS.md resource rules
+C11-015	governance	No data/ files modified during Phase 11b	Review Phase 11b logs; confirm no writes under data/ directory; git status shows data/ unchanged	pending_phase11b	AGENTS.md resource rules
+C11-016	direction	Phase 11b dry-run confirms ident.1 = numerator_group, ident.2 = denominator_group	Dry-run log must record: ident.1 cells = numerator group cells, ident.2 cells = denominator group cells; positive avg_log2FC direction matches numerator higher	pending_phase11b	Phase 11 §8A direction convention
+C11-017	direction	Output DE table schema includes direction columns	Verify DE CSV has denominator_group, numerator_group, ident_1_group, ident_2_group, fc_direction_definition columns; ident_1_group == numerator_group and ident_2_group == denominator_group	pending_phase11b	Phase 11 §8A direction convention
+C11-018	direction	pct.1 documented as numerator/ident.1 percentage; pct.2 as denominator/ident.2	README and DE CSV documentation must state pct.1 = % expressing in ident.1 (numerator), pct.2 = % expressing in ident.2 (denominator)	pending_phase11b	Phase 11 §8A direction convention

@@ -1,0 +1,70 @@
+==========================================
+Extract start: 2026-05-01 14:04:04
+Source: <PROJECT_ROOT>/data/raw_geo/GSE225948_RAW.tar
+Target: <PROJECT_ROOT>/data/processed_geo
+==========================================
+[EXTRACT] tar -xf <PROJECT_ROOT>/data/raw_geo/GSE225948_RAW.tar -C <PROJECT_ROOT>/data/processed_geo
+[OK] Extracted 58 files
+
+Files in <PROJECT_ROOT>/data/processed_geo:
+<PROJECT_ROOT>/data/processed_geo/GSM7060815_Brain_GR180716_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060815_Brain_GR180716_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060816_Brain_GR181128_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060816_Brain_GR181128_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060817_Brain_GR181212_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060817_Brain_GR181212_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060818_Brain_GR190110_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060818_Brain_GR190110_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060819_Brain_GR180426_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060819_Brain_GR180426_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060820_Brain_GR180614_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060820_Brain_GR180614_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060821_Brain_GR180919_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060821_Brain_GR180919_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060822_Brain_GR181024_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060822_Brain_GR181024_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060823_Brain_GR180125_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060823_Brain_GR180125_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060824_Brain_GR180613_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060824_Brain_GR180613_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060825_Brain_GR180905_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060825_Brain_GR180905_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060826_Brain_GR181114_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060826_Brain_GR181114_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060827_Brain_aged_GR210708_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060827_Brain_aged_GR210708_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060828_Brain_aged_GR200728_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060828_Brain_aged_GR200728_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060829_Brain_aged_GR200723_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060829_Brain_aged_GR200723_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060830_Brain_aged_GR200716_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060830_Brain_aged_GR200716_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060831_Brain_aged_GR210225_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060831_Brain_aged_GR210225_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060832_Brain_aged_GR200812_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060832_Brain_aged_GR200812_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060833_Blood_GR18110701_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060833_Blood_GR18110701_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060834_Blood_GR18121901_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060834_Blood_GR18121901_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060835_Blood_GR190417_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060835_Blood_GR190417_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060836_Blood_GR190522_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060836_Blood_GR190522_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060837_Blood_GR18110702_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060837_Blood_GR18110702_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060838_Blood_GR18121902_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060838_Blood_GR18121902_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060839_Blood_GR190116_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060839_Blood_GR190116_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060840_Blood_GR190410_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060840_Blood_GR190410_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060841_Blood_GR181120_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060841_Blood_GR181120_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060842_Blood_GR190415_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060842_Blood_GR190415_metadata.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060843_Blood_GR190529_counts.csv.gz
+<PROJECT_ROOT>/data/processed_geo/GSM7060843_Blood_GR190529_metadata.csv.gz
+
+Total size:
+515M	<PROJECT_ROOT>/data/processed_geo

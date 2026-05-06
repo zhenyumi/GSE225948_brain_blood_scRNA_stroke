@@ -1,0 +1,4 @@
+group_label	display_group	n_gsm	total_cells_in_plotting_subset	mean_pct_cd47_positive	median_pct_cd47_positive	min_pct_cd47_positive	max_pct_cd47_positive	sem_pct_cd47_positive	mean_cd47_expression_group_mean	median_cd47_expression_group_median	min_mean_cd47_expression	max_mean_cd47_expression	sem_mean_cd47_expression	low_cell_count_gsm_flag
+ShamD02	Sham D02	4	2000	15.1575	15.095	14.32	16.12	0.4442	0.168	0.1544	0.1492	0.2139	0.0154	FALSE
+StrokeD02	Stroke D02	4	2000	28.13	23.905	14.71	50	7.7706	0.2187	0.1983	0.1255	0.3528	0.0512	TRUE
+StrokeD14	Stroke D14	4	2000	26.15	23.575	14.97	42.48	6.7322	0.3677	0.356	0.1405	0.6182	0.1193	FALSE

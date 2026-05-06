@@ -1,0 +1,13 @@
+category	description	impact	applies_to
+method_deviation	only.pos=FALSE (paper used TRUE)	reports both directions; exploratory deviation	all 51 comparisons
+method_deviation	logfc.threshold=0 (paper used log2(1.5))	no pre-filtering; exploratory deviation	all 51 comparisons
+method_deviation	latent.vars=nFeature_RNA (not in paper)	technical covariate; documented deviation	all 51 comparisons
+method_deviation	max.cells.per.ident=2000 (paper-faithful)	subsamples cells per identity class; paper-faithful	all 51 comparisons
+data_limitation	Matrix units: preliminary_processed_noninteger_units_uncertain	LFC magnitude depends on normalization method	all 51 comparisons
+data_limitation	counts layer all-zero; not raw UMI	pseudobulk/DESeq2/edgeR blocked	all 51 comparisons
+inference_limitation	MAST cell-level DE; pseudoreplication caveat	not confirmatory sample-level inference	all 51 comparisons
+inference_limitation	Small replicate structure (4 vs 4 or 4 vs 3)	limited power for subtle effects	all 51 comparisons
+inference_limitation	p_val_adj is Bonferroni (conservative)	not FDR; may miss weak signals	all 51 comparisons
+inference_limitation	Subsampling randomness via random.seed=1	different seeds produce slightly different results	all 51 comparisons
+non_executed	10 approved_with_warnings rows NOT executed	see phase11_de_execution_spec.tsv	warning-tier items
+non_executed	5 method_review_only rows NOT executed	see phase11_blocked_de_items.tsv	blocked items

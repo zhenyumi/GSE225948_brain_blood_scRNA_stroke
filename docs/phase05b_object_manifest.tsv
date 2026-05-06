@@ -1,0 +1,32 @@
+file	path	rds_size_mb	ngenes	ncells	tissue	condition	time_point	age_group	sex	replicate
+GSM7060815_seurat.rds	objects/phase05b/GSM7060815_seurat.rds	16.1	19704	3465	brain	Sham	Day 2	young	male	replicate1
+GSM7060816_seurat.rds	objects/phase05b/GSM7060816_seurat.rds	18.1	19704	4714	brain	Sham	Day 2	young	male	replicate2
+GSM7060817_seurat.rds	objects/phase05b/GSM7060817_seurat.rds	9.8	19704	3048	brain	Sham	Day 2	young	male	replicate3
+GSM7060818_seurat.rds	objects/phase05b/GSM7060818_seurat.rds	12.3	19704	3802	brain	Sham	Day 2	young	male	replicate4
+GSM7060819_seurat.rds	objects/phase05b/GSM7060819_seurat.rds	25.5	19704	3540	brain	Stroke	Day 2	young	male	replicate1
+GSM7060820_seurat.rds	objects/phase05b/GSM7060820_seurat.rds	17.1	19704	3335	brain	Stroke	Day 2	young	male	replicate2
+GSM7060821_seurat.rds	objects/phase05b/GSM7060821_seurat.rds	25.6	19704	3457	brain	Stroke	Day 2	young	male	replicate3
+GSM7060822_seurat.rds	objects/phase05b/GSM7060822_seurat.rds	30.8	19704	4491	brain	Stroke	Day 2	young	male	replicate4
+GSM7060823_seurat.rds	objects/phase05b/GSM7060823_seurat.rds	24.9	19704	2983	brain	Stroke	Day 14	young	male	replicate1
+GSM7060824_seurat.rds	objects/phase05b/GSM7060824_seurat.rds	14.7	19704	2648	brain	Stroke	Day 14	young	male	replicate2
+GSM7060825_seurat.rds	objects/phase05b/GSM7060825_seurat.rds	21.3	19704	2665	brain	Stroke	Day 14	young	male	replicate3
+GSM7060826_seurat.rds	objects/phase05b/GSM7060826_seurat.rds	19.1	19704	5121	brain	Stroke	Day 14	young	male	replicate4
+GSM7060827_seurat.rds	objects/phase05b/GSM7060827_seurat.rds	4.9	27514	1143	brain	Sham	Day 2	aged	male	replicate1
+GSM7060828_seurat.rds	objects/phase05b/GSM7060828_seurat.rds	13	27514	3069	brain	Sham	Day 2	aged	female	replicate1
+GSM7060829_seurat.rds	objects/phase05b/GSM7060829_seurat.rds	8.4	27514	1147	brain	Stroke	Day 2	aged	male	replicate1
+GSM7060830_seurat.rds	objects/phase05b/GSM7060830_seurat.rds	13.8	27514	2535	brain	Stroke	Day 2	aged	female	replicate1
+GSM7060831_seurat.rds	objects/phase05b/GSM7060831_seurat.rds	8.4	27514	1469	brain	Stroke	Day 2	aged	female	replicate2
+GSM7060832_seurat.rds	objects/phase05b/GSM7060832_seurat.rds	11.6	27514	2636	brain	Stroke	Day 14	aged	female	replicate1
+GSM7060833_seurat.rds	objects/phase05b/GSM7060833_seurat.rds	27.6	16623	6328	peripheral_blood	Sham	Day 2	young	male	replicate1
+GSM7060834_seurat.rds	objects/phase05b/GSM7060834_seurat.rds	15.3	16623	4753	peripheral_blood	Sham	Day 2	young	male	replicate2
+GSM7060835_seurat.rds	objects/phase05b/GSM7060835_seurat.rds	12.6	16623	3144	peripheral_blood	Sham	Day 2	young	male	replicate3
+GSM7060836_seurat.rds	objects/phase05b/GSM7060836_seurat.rds	13	16623	3504	peripheral_blood	Sham	Day 2	young	male	replicate4
+GSM7060837_seurat.rds	objects/phase05b/GSM7060837_seurat.rds	22.4	16623	5701	peripheral_blood	Stroke	Day 2	young	male	replicate1
+GSM7060838_seurat.rds	objects/phase05b/GSM7060838_seurat.rds	6.7	16623	2360	peripheral_blood	Stroke	Day 2	young	male	replicate2
+GSM7060839_seurat.rds	objects/phase05b/GSM7060839_seurat.rds	13.8	16623	4820	peripheral_blood	Stroke	Day 2	young	male	replicate3
+GSM7060840_seurat.rds	objects/phase05b/GSM7060840_seurat.rds	22.5	16623	5456	peripheral_blood	Stroke	Day 2	young	male	replicate4
+GSM7060841_seurat.rds	objects/phase05b/GSM7060841_seurat.rds	19.4	16623	6241	peripheral_blood	Stroke	Day 14	young	male	replicate1
+GSM7060842_seurat.rds	objects/phase05b/GSM7060842_seurat.rds	21	16623	4960	peripheral_blood	Stroke	Day 14	young	male	replicate2
+GSM7060843_seurat.rds	objects/phase05b/GSM7060843_seurat.rds	18.5	16623	4442	peripheral_blood	Stroke	Day 14	young	male	replicate3
+brain_merged_seurat.rds	objects/phase05b/brain_merged_seurat.rds	294	27641	55268	brain	merged	merged	merged	merged	merged
+blood_merged_seurat.rds	objects/phase05b/blood_merged_seurat.rds	192.1	16623	51709	peripheral_blood	merged	merged	merged	merged	merged

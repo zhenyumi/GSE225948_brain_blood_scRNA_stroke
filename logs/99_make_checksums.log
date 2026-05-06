@@ -1,0 +1,76 @@
+==========================================
+Checksum & Manifest generation: 2026-05-01 14:07:43
+==========================================
+[CHECKSUM] Processing raw_geo files...
+  [OK] GSE225948_family.soft.gz (7283cc4eb56c0bd76c398c3a2153c926e88bfb183024aad06f7bf61a59aebaa6)
+  [OK] GSE225948_family.xml.tgz (965286cef69252ce1455b20f4961868eab63d029a868ff3629c624558b99c262)
+  [OK] GSE225948_RAW.tar (dbdceec3e423954d5c6daef320bf5c3edfbc890172cb8d569690b4ac6fa8274e)
+  [OK] GSE225948_series_matrix.txt.gz (292f8b23d41230ef2cee0c1d92991125b0c34b5d69e743e7345147309a276703)
+[CHECKSUM] Processing processed_geo files...
+  [OK] GSM7060815_Brain_GR180716_counts.csv.gz (9a12df278f929d33ee239dfc66ebe8817a19f841692a7bfdded930338769b93c)
+  [OK] GSM7060815_Brain_GR180716_metadata.csv.gz (5417ab74041542b8b1b70e52a92461cedf277c631b82e942d0a4cdad3b8a697a)
+  [OK] GSM7060816_Brain_GR181128_counts.csv.gz (720264165e14234bfd8ab363ea9c7e26efbb9e64a364ed6dee9c59fa5d4ce981)
+  [OK] GSM7060816_Brain_GR181128_metadata.csv.gz (87421fb77a7400ceede3c9d8c3a49ecf43ca241db801dca52b87f4c36d807839)
+  [OK] GSM7060817_Brain_GR181212_counts.csv.gz (65d2ba29e68acd054c57adf52cb989de6c024d7b57008f8c5d0a59210b094eda)
+  [OK] GSM7060817_Brain_GR181212_metadata.csv.gz (aaf51f3a2def22f77ea8a6bf1b53fd386595bfa0365f2381ac79def097b15dc4)
+  [OK] GSM7060818_Brain_GR190110_counts.csv.gz (f88b98eb74e175ed2b607147aec45097aaa4ba6c92313309444163374831bed1)
+  [OK] GSM7060818_Brain_GR190110_metadata.csv.gz (b82c8987d08d9e6660f6921909cd22e64334b215e4f9e40159dc23781f07cbd5)
+  [OK] GSM7060819_Brain_GR180426_counts.csv.gz (b6a7aac189a482f5bbc3250137507c1a8c44f8ddbee10af83b940d49ed1d5d5c)
+  [OK] GSM7060819_Brain_GR180426_metadata.csv.gz (333191a444681e23a01da2b67e67f036530a4efedd00e35ef79bf0f741a21607)
+  [OK] GSM7060820_Brain_GR180614_counts.csv.gz (b03ee9662ea9f51ed1df67c9ece71c0a1c0ea07717d8cb35040559c48a6dc842)
+  [OK] GSM7060820_Brain_GR180614_metadata.csv.gz (5f1f30814aa64ce74ae496b7a5ebbd0265df04e09d8ca0b2955eae124dcd19fe)
+  [OK] GSM7060821_Brain_GR180919_counts.csv.gz (fe183e0433ef4debbf6c36ca95d2d6a197a557abe8307c570d34e84ea178bc84)
+  [OK] GSM7060821_Brain_GR180919_metadata.csv.gz (7fd11f4c7afd35e559d973becc79563d4b3a895a857cfec5527dc35dfcb59099)
+  [OK] GSM7060822_Brain_GR181024_counts.csv.gz (27059f9e8ba203c5cd2667be90fbc707d00f7a3046e09d1226192ee91fef9bcd)
+  [OK] GSM7060822_Brain_GR181024_metadata.csv.gz (638a3f26be219f355dc2ed90beeafebe62e8a5e1bef3b23242e9cb4d476fcf32)
+  [OK] GSM7060823_Brain_GR180125_counts.csv.gz (ba8ee7aa11b98d3e128db90d80c7172a9cabd75213d4afec59e4f98ab928d45f)
+  [OK] GSM7060823_Brain_GR180125_metadata.csv.gz (a22a137e876ef2e6d702db90e5b42f8ee658fafc21f4eecfe88c4a0aaa1308f4)
+  [OK] GSM7060824_Brain_GR180613_counts.csv.gz (9c8d3f8cdec53c7fc8f0db9feb3c8ae55d2be264ce91d281af263716ba2e7c46)
+  [OK] GSM7060824_Brain_GR180613_metadata.csv.gz (94870930526f7a2cb606aa7f355052e0c61268e31a51c6b3db4ca602774bfdac)
+  [OK] GSM7060825_Brain_GR180905_counts.csv.gz (c59ef332d74d9c0989642ef593a1dbd253306be88c3a2fc9efb28d1672354df2)
+  [OK] GSM7060825_Brain_GR180905_metadata.csv.gz (7e0228e981a68ca25472378da0b771474f7f3de8fa05cbb94ffbd91b6aafbad9)
+  [OK] GSM7060826_Brain_GR181114_counts.csv.gz (6047ff3fdae517be427f0a92eb3631da4e4f4bfecef5ecf86d1ec7abf4dc095d)
+  [OK] GSM7060826_Brain_GR181114_metadata.csv.gz (77df3054dffd327c8d35fd492a982a920c45accd15e622646837f816c51be135)
+  [OK] GSM7060827_Brain_aged_GR210708_counts.csv.gz (3a00235cd3705de7abfaedba6c25e4cfddf399ed7719c181e7d71df6f871cb20)
+  [OK] GSM7060827_Brain_aged_GR210708_metadata.csv.gz (cc4e006ad9cbd819b2531b35db8782a11741f83c739aa456c41a7124c10e6016)
+  [OK] GSM7060828_Brain_aged_GR200728_counts.csv.gz (ad8c9d318b928d9e07e8b393f3be55f3958feff5e12ddb539473a5c3e91a3d89)
+  [OK] GSM7060828_Brain_aged_GR200728_metadata.csv.gz (1009da293300d95aab04b630a09a60899f85aef776f7fb1175c98e770bd1409f)
+  [OK] GSM7060829_Brain_aged_GR200723_counts.csv.gz (94d4a5b8056b33a2eb77f1ab08da947341af66307c928a90464ebcba715f98f3)
+  [OK] GSM7060829_Brain_aged_GR200723_metadata.csv.gz (d7b1af775f357f07ae9fc6863a9b5aedaae96b0052391cf19dc4477fabcf83e3)
+  [OK] GSM7060830_Brain_aged_GR200716_counts.csv.gz (3c57441fb91d0e2fc0cbfc2a8c23c572538edfb4577daa8f84328fb1cf0dcb2d)
+  [OK] GSM7060830_Brain_aged_GR200716_metadata.csv.gz (f2f088b51acf111a7763f7306114bcf890d7fb9717a2cc50b1db76f76d477b60)
+  [OK] GSM7060831_Brain_aged_GR210225_counts.csv.gz (737408c8eff05fae1ee58ee83233542f07def50ecddf60b3fcb124e0fa7f1748)
+  [OK] GSM7060831_Brain_aged_GR210225_metadata.csv.gz (41a3e69c598fbdf3ffa59f1b7cc4c40d615844728d18763eaa4e7c55b638b19d)
+  [OK] GSM7060832_Brain_aged_GR200812_counts.csv.gz (251d64da352026d84049ae43f8ab887095e29f8478e658634383901851176f94)
+  [OK] GSM7060832_Brain_aged_GR200812_metadata.csv.gz (a29229c7bbbf034c2091887a5a9b09a68e41431708bfff963654a06158c45f79)
+  [OK] GSM7060833_Blood_GR18110701_counts.csv.gz (9cb793e949ed5cd817d1c231dd4795066da45ace71c753e4b6cbd3db22ac15c7)
+  [OK] GSM7060833_Blood_GR18110701_metadata.csv.gz (050943765be87972e1628e11b2515851e3d5d899fba0f46d89eabfdc5f7a3499)
+  [OK] GSM7060834_Blood_GR18121901_counts.csv.gz (b4ab13379f484581d40e01fc34aa756cc9835814044ddc2e2dc41c05cad6cf88)
+  [OK] GSM7060834_Blood_GR18121901_metadata.csv.gz (10466c700990b966ee1821b8a4c92b71afe0af5207ffccdacc0a82833eaca10e)
+  [OK] GSM7060835_Blood_GR190417_counts.csv.gz (52794314c3032700b7e26fb2741eafe670dabcb420527cfc77d9e882be32d578)
+  [OK] GSM7060835_Blood_GR190417_metadata.csv.gz (cc788194aa34fa93ac22808a64d2256e179377f5e3b3ed669b1ef908ab4bff26)
+  [OK] GSM7060836_Blood_GR190522_counts.csv.gz (54bb4f581778e6181f2104a47067a691229b0232c689a7f40c4012b1d8fde215)
+  [OK] GSM7060836_Blood_GR190522_metadata.csv.gz (b62049b3ca35b3a22896ee62a29fe3aa9725f55474bfa03280cf045c091bea0e)
+  [OK] GSM7060837_Blood_GR18110702_counts.csv.gz (92d026c09e2cfc0e36dcb1c6d9f31513764a869253ab94c485b3eb8f9ba624fc)
+  [OK] GSM7060837_Blood_GR18110702_metadata.csv.gz (e67f98e1c6132b57f810ecda170dbd8c29c651b2a9ec5c063984f8245eac6494)
+  [OK] GSM7060838_Blood_GR18121902_counts.csv.gz (caeb1958502d69228153ab86c5737c7f987559cdb6437c5045f04d3677790137)
+  [OK] GSM7060838_Blood_GR18121902_metadata.csv.gz (e7eefd4589bad35149cf65d4da88d679b5ed0d7c188bb9d4494b5bf679ea8243)
+  [OK] GSM7060839_Blood_GR190116_counts.csv.gz (a64773ea47e6f734e48df1d9894b6dadad77672eb8d9e6a1b6179b3ab277f412)
+  [OK] GSM7060839_Blood_GR190116_metadata.csv.gz (2a9ca832ed2acb1321a8edd7ab176b377a50c9ac82e1e204f3b6e73c40378c78)
+  [OK] GSM7060840_Blood_GR190410_counts.csv.gz (3fb4f158e330b170df9599d9997207ba74e9b1f99277b8762f4e954cb41ff3df)
+  [OK] GSM7060840_Blood_GR190410_metadata.csv.gz (3f2483bbe3f88614df7417dde515ad8e39ae7ccf57194fd88639e610b0cc402c)
+  [OK] GSM7060841_Blood_GR181120_counts.csv.gz (ad3b87a8955884f34dd2481cb39a4d50ec4513c279512ccaf551874a0caa022d)
+  [OK] GSM7060841_Blood_GR181120_metadata.csv.gz (9aece2edabaa220dbd3361d3fb96759540d3190ce71aabaa15a6a23c6c22d790)
+  [OK] GSM7060842_Blood_GR190415_counts.csv.gz (bf8a61b4a2c7e9feca4a5dd2f7dc6d12d0000e9a2ed250e05efea7364c904daf)
+  [OK] GSM7060842_Blood_GR190415_metadata.csv.gz (d95fa827e8ce750011b4cd7e574762a61fce971367b8a695cf9d31d444a8daa9)
+  [OK] GSM7060843_Blood_GR190529_counts.csv.gz (1242e91f4409ddefa6c6d86e5dac6c401f8cff9072a21cd6cc4436508eae2960)
+  [OK] GSM7060843_Blood_GR190529_metadata.csv.gz (c8c5db2fc0d25bbde10cbb2ae6aa92634bd0c232bd33aeeafd47c277500872f1)
+[CHECKSUM] Processing metadata files...
+
+=== Summary ===
+SHA256 checksums: <PROJECT_ROOT>/checksums/sha256sum.txt
+Download manifest: <PROJECT_ROOT>/data/metadata/download_manifest.tsv
+Processed files manifest: <PROJECT_ROOT>/data/metadata/processed_files_manifest.tsv
+Total checksummed files:       67
+
+[DONE] Checksum & manifest generation complete: 2026-05-01 14:07:48

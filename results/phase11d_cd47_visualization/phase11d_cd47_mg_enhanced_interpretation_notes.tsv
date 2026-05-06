@@ -1,0 +1,7 @@
+note_id	note_text	note_type
+N01	StrokeD02 is heterogeneous: GSM7060819 (20%) and GSM7060822 (27.8%) are elevated, but GSM7060820 (14.7%) is near Sham baseline, and GSM7060821 (50% but n=38) has low cell count.	interpretation
+N02	StrokeD14 contains high-expression pooled experiments (GSM7060823 at 31.9%, GSM7060825 at 42.5%) but also two pooled experiments near baseline (GSM7060824 at 15.0%, GSM7060826 at 15.2%).	interpretation
+N03	GSM7060821 (StrokeD02 rep 3) has only 38 Mg cells in the maxcells2000 plotting subset (58 total in full object). Its 50% Cd47+ fraction is based on only 19 positive cells and should be interpreted cautiously.	warning
+N04	All enhanced plots are descriptive/supplemental only. No new DE analysis was performed for this enhanced visualization. Original Phase 11b MAST results are unchanged.	provenance
+N05	Each point represents one GSM-level pooled experiment (Drop-seq library from 4-5 pooled brain hemispheres), not a single mouse. Individual mouse-level expression cannot be recovered from pooled experiments.	terminology
+N06	Data basis: max.cells.per.ident=2000, random.seed=1 plotting subset. Matches Phase 11b source paper parameters. Phase 11d enhanced is additive to Phase 11d original; original plots are retained.	provenance

@@ -1,0 +1,46 @@
+# Large data (downloadable from GEO)
+data/processed_geo/
+data/raw_geo/
+data/raw_sra/
+data/metadata/download_manifest.tsv
+data/metadata/processed_files_manifest.tsv
+
+# Seurat objects (reproducible from scripts)
+objects/
+
+# Copyrighted material
+references/Source_paper.pdf
+
+# Archive (duplicate legacy results)
+results/archive/
+
+# Prompts (user-specific)
+docs/audit_prompt.md
+docs/audit_prompt_comprehensive.md
+docs/phase11b_remediation_prompt.txt
+docs/phase11d_cd47_visualization_prompt.txt
+
+# AI agent configuration
+.agents/
+
+# R system files
+.Rhistory
+.RData
+.RDataTmp
+.Rprofile
+.Renviron
+*.Rproj
+.Rproj.user/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor temp files
+*.swp
+*.swo
+*~

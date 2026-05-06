@@ -1,0 +1,24 @@
+parameter	value
+method	MAST via Seurat FindMarkers
+test.use	MAST
+assay	RNA
+slot	data
+latent.vars	nFeature_RNA
+densify	FALSE
+min.cells.group	10
+logfc.threshold	0
+min.pct	0.1
+only.pos	FALSE
+max.cells.per.ident	2000
+random.seed	1
+direction_convention	control_denominator
+fc_direction_definition	avg_log2FC = log2(numerator_group / denominator_group)
+seurat_version	5.5.0
+mast_version	1.36.0
+r_version	4.5.1
+matrix_version	1.7.3
+ggplot2_version	4.0.3
+seuratobject_version	5.3.0
+remediation_date	2026-05-03
+remediation_reason	add max.cells.per.ident=2000 random.seed=1 to match source paper
+remediation_archive	results/archive/phase11b_pre_maxcells2000_remediation_20260503_160037/

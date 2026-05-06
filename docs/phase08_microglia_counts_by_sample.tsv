@@ -1,0 +1,19 @@
+GSM	tissue	condition	time_point	age_group	sex	replicate	mg_total_cells
+GSM7060815	brain	Sham	Day 2	young	male	1	2388
+GSM7060816	brain	Sham	Day 2	young	male	2	3293
+GSM7060817	brain	Sham	Day 2	young	male	3	2093
+GSM7060818	brain	Sham	Day 2	young	male	4	3100
+GSM7060819	brain	Stroke	Day 2	young	male	1	618
+GSM7060820	brain	Stroke	Day 2	young	male	2	693
+GSM7060821	brain	Stroke	Day 2	young	male	3	58
+GSM7060822	brain	Stroke	Day 2	young	male	4	1324
+GSM7060823	brain	Stroke	Day 14	young	male	1	904
+GSM7060824	brain	Stroke	Day 14	young	male	2	957
+GSM7060825	brain	Stroke	Day 14	young	male	3	684
+GSM7060826	brain	Stroke	Day 14	young	male	4	2625
+GSM7060827	brain	Sham	Day 2	aged	male	1	329
+GSM7060828	brain	Sham	Day 2	aged	female	1	2385
+GSM7060829	brain	Stroke	Day 2	aged	male	1	326
+GSM7060830	brain	Stroke	Day 2	aged	female	1	956
+GSM7060831	brain	Stroke	Day 2	aged	female	2	170
+GSM7060832	brain	Stroke	Day 14	aged	female	1	1804
